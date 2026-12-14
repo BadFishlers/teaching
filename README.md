@@ -12,9 +12,9 @@ this is a test github for teaching friends or for like storage or whatever
 <br>
 <br>
 <p align="center">
-<img src="https://github.com/BadFishlers/teaching/blob/5a99e5a8d036d50ecf56897fd950bf655dc1b74f/bro137.webp" width="10"/>
+<img src="https://github.com/BadFishlers/teaching/blob/cefdd5d215af23930b3b1e47b63424e67510cc24/image_2026-12-14_225418866.png" width="10"/>
 <p align="center"> $\color{#522515}{"you}$ $\color{#7a432f}{are}$ $\color{#b0664c}{dearer}$ $\color{#c99785}{to}$ $\color{#522515}{me}$ $\color{#7a432f}{than}$ $\color{#b0664c}{all}$ $\color{#c99785}{the}$ $\color{#522515}{bats}$ $\color{#7a432f}{in}$ $\color{#b0664c}{all}$ $\color{#c99785}{caves}$ $\color{#522515}{in}$ $\color{#7a432f}{the}$ $\color{#b0664c}{world."}$ 
- <img src
+<img src="https://github.com/BadFishlers/teaching/blob/5a99e5a8d036d50ecf56897fd950bf655dc1b74f/bro137.webp" width="20"/>
   
    <p align="center">
     <img src="https://github.com/BadFishlers/teaching/blob/5a99e5a8d036d50ecf56897fd950bf655dc1b74f/bro156.gif" width="600"/ >
@@ -29,3 +29,6 @@ this is a test github for teaching friends or for like storage or whatever
 <a href="https://x.com/mugmang0"> <img src="https://github.com/BadFishlers/teaching/blob/9390b2e5018d0b502f7e9a971636c256b92b646d/Untitled2814_20261214003919.png" alt="gee" width="150"></a>
     <img src="https://github.com/BadFishlers/teaching/blob/cefdd5d215af23930b3b1e47b63424e67510cc24/image_2026-12-14_225418866.png" width="20"/ >
 </p> 
+<p align="center">
+<img src="https://github.com/BadFishlers/teaching/blob/cefdd5d215af23930b3b1e47b63424e67510cc24/image_2026-12-14_225418866.png" width="10"/ >
+ 
